@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Aruzhan Sarsenova",
+    "email": "aruzhan.sarsenova@example.com",
+    "title": "Frontend Developer",
+    "bio": "Third-year IT student at Astana IT University. Interested in web development and UI design."
+  },
+  {
+    "id": 2,
+    "name": "Dias Bekov",
+    "email": "dias.bekov@example.com",
+    "title": "Backend Developer",
+    "bio": "Node.js developer with experience in Express and MongoDB."
+  }
+]
